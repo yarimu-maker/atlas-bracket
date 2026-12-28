@@ -261,23 +261,23 @@
 
       <!-- Actions + Inline Quick Adjusters BELOW the result -->
       <div class="bg-white border border-[var(--line)] rounded-2xl p-3.5 sm:p-4 space-y-3">
-        <div class="grid grid-cols-3 gap-2">
-          <label class="flex flex-col gap-1">
+        <div class="grid grid-cols-[minmax(0,0.92fr)_minmax(0,1.28fr)_minmax(0,0.95fr)] sm:grid-cols-3 gap-1.5 sm:gap-2">
+          <label class="flex flex-col gap-1 min-w-0">
             <span class="text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">Month</span>
-            <select id="resultMonthSelect" class="w-full rounded-lg border border-[var(--line)] bg-[var(--bg)] px-2 py-1.5 text-xs font-semibold focus:outline-none focus:border-[var(--accent)]"></select>
+            <select id="resultMonthSelect" class="w-full rounded-lg border border-[var(--line)] bg-[var(--bg)] px-1.5 sm:px-2 py-1.5 text-[11px] sm:text-xs font-semibold focus:outline-none focus:border-[var(--accent)]"></select>
           </label>
-          <label class="flex flex-col gap-1">
+          <label class="flex flex-col gap-1 min-w-0">
             <span class="text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">Depth</span>
-            <select id="resultDepthSelect" class="w-full rounded-lg border border-[var(--line)] bg-[var(--bg)] px-2 py-1.5 text-xs font-semibold focus:outline-none focus:border-[var(--accent)]">
+            <select id="resultDepthSelect" class="w-full rounded-lg border border-[var(--line)] bg-[var(--bg)] px-1.5 sm:px-2 py-1.5 text-[11px] sm:text-xs font-semibold focus:outline-none focus:border-[var(--accent)]">
               <option value="all">All tiers</option>
               <option value="iconic">Iconic</option>
               <option value="second">Second City</option>
               <option value="radar">Off the Radar</option>
             </select>
           </label>
-          <label class="flex flex-col gap-1">
+          <label class="flex flex-col gap-1 min-w-0">
             <span class="text-[10px] font-semibold uppercase tracking-wider text-[var(--muted)]">Flight</span>
-            <select id="resultFlightSelect" class="w-full rounded-lg border border-[var(--line)] bg-[var(--bg)] px-2 py-1.5 text-xs font-semibold focus:outline-none focus:border-[var(--accent)]">
+            <select id="resultFlightSelect" class="w-full rounded-lg border border-[var(--line)] bg-[var(--bg)] px-1.5 sm:px-2 py-1.5 text-[11px] sm:text-xs font-semibold focus:outline-none focus:border-[var(--accent)]">
               <option value="any">Anywhere</option>
               <option value="short">Under 4h</option>
               <option value="mid">4–8h</option>
@@ -1396,7 +1396,7 @@
         soundtrack: "Atmospheric Nordic ambient & post-rock"
       },
       {
-        id: "rovinj", city: "Rovinj", country: "Croatia", region: "Europe", depth: "radar",
+        id: "rovinj", city: "Rovinj", country: "Croatia", region: "Europe", depth: "second",
         lat: 45.08, lon: 13.64, bestMonths: [5,6,9,10], theme: "warm",
         traits: ["culture", "water", "quiet", "spontaneous", "warm", "comfort"],
         tagline: "Venetian bell tower rising out of warm ochre Adriatic alleys.",
@@ -1404,7 +1404,7 @@
         soundtrack: "Sunlit Mediterranean guitar"
       },
       {
-        id: "colmar", city: "Colmar", country: "France", region: "Europe", depth: "radar",
+        id: "colmar", city: "Colmar", country: "France", region: "Europe", depth: "second",
         lat: 48.08, lon: 7.36, bestMonths: [4,5,6,9,10,12], theme: "warm",
         traits: ["culture", "water", "quiet", "spontaneous", "cool", "comfort"],
         tagline: "Flower-boxed Alsatian canals ringed by sunlit vineyard slopes.",
@@ -1492,7 +1492,7 @@
         soundtrack: "Slow dub-chill & acoustic guitar"
       },
       {
-        id: "naoshima", city: "Naoshima", country: "Japan", region: "East Asia", depth: "radar",
+        id: "naoshima", city: "Naoshima", country: "Japan", region: "East Asia", depth: "second",
         lat: 34.46, lon: 133.99, bestMonths: [4,5,9,10,11], theme: "cool",
         traits: ["culture", "water", "quiet", "structured", "warm", "comfort"],
         tagline: "Concrete art museums and seaside sculptures across a quiet island.",
@@ -1565,6 +1565,38 @@
       },
 
       // --- OFF THE RADAR ---
+      {
+        id: "ilulissat", city: "Ilulissat", country: "Greenland", region: "Arctic", depth: "radar",
+        lat: 69.22, lon: -51.10, bestMonths: [2,3,6,7,8,9], theme: "cool",
+        traits: ["nature", "water", "quiet", "spontaneous", "cool", "frontier"],
+        tagline: "Colossal icebergs drifting quietly past brightly painted wooden huts.",
+        seasonNote: "Midnight sun disk-bay kayaking in summer or crisp northern lights in early spring.",
+        soundtrack: "Glacial ambient & hushed Nordic strings"
+      },
+      {
+        id: "chachapoyas", city: "Chachapoyas", country: "Peru", region: "South America", depth: "radar",
+        lat: -6.23, lon: -77.87, bestMonths: [5,6,7,8,9,10], theme: "cool",
+        traits: ["nature", "mountain", "quiet", "spontaneous", "cool", "frontier"],
+        tagline: "Cloud-forest fortresses and towering waterfalls far off the Inca Trail.",
+        seasonNote: "Drier Andean winter clears mist off Kuélap walls and Gocta Falls.",
+        soundtrack: "Mist-soft acoustic flute & folk guitar"
+      },
+      {
+        id: "mompox", city: "Mompox", country: "Colombia", region: "South America", depth: "radar",
+        lat: 9.24, lon: -74.43, bestMonths: [12,1,2,3], theme: "warm",
+        traits: ["culture", "water", "quiet", "spontaneous", "warm", "frontier"],
+        tagline: "Time-paused colonial island town along the slow Magdalena River.",
+        seasonNote: "Dry, golden river breezes with filigree silver workshops and quiet dusk plazas.",
+        soundtrack: "Slow river cumbia & warm nylon guitar"
+      },
+      {
+        id: "sao-tome", city: "São Tomé", country: "São Tomé & Príncipe", region: "Africa", depth: "radar",
+        lat: 0.34, lon: 6.73, bestMonths: [6,7,8,9,1,2], theme: "warm",
+        traits: ["nature", "water", "quiet", "spontaneous", "warm", "frontier"],
+        tagline: "Volcanic spires, wild cocoa plantations, and empty equatorial bays.",
+        seasonNote: "Gravanã dry season brings gentle ocean breezes and clear rainforest peaks.",
+        soundtrack: "Island acoustic & warm lusophone grooves"
+      },
       {
         id: "khiva", city: "Khiva", country: "Uzbekistan", region: "Central Asia", depth: "radar",
         lat: 41.38, lon: 60.36, bestMonths: [4,5,9,10], theme: "desert",
@@ -1662,7 +1694,7 @@
         soundtrack: "Warm acoustic percussion & hypnotic modal themes"
       },
       {
-        id: "takayama", city: "Takayama", country: "Japan", region: "East Asia", depth: "radar",
+        id: "takayama", city: "Takayama", country: "Japan", region: "East Asia", depth: "second",
         lat: 36.15, lon: 137.25, bestMonths: [4,5,10,11,12,1,2], theme: "cool",
         traits: ["culture", "mountain", "quiet", "spontaneous", "cool", "comfort"],
         tagline: "Dark-timber mountain streets, sake breweries, and alpine snow.",
@@ -2032,9 +2064,14 @@
               </div>
 
               <div class="p-3.5 rounded-2xl bg-[var(--bg)] border border-[var(--line)]">
-                <p class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)] mb-1 flex items-center gap-1.5">
-                  <i data-lucide="music" class="w-3 h-3 text-[var(--accent)]"></i> Soundtrack Vibe
-                </p>
+                <div class="flex items-center justify-between gap-2 mb-1">
+                  <p class="text-[10px] font-semibold uppercase tracking-[0.14em] text-[var(--muted)] flex items-center gap-1.5">
+                    <i data-lucide="music" class="w-3 h-3 text-[var(--accent)]"></i> Soundtrack Vibe
+                  </p>
+                  <a href="https://yarimu-maker.github.io/mood-player/" target="_blank" rel="noopener" class="inline-flex items-center gap-0.5 text-[10px] font-semibold text-[var(--teal)] hover:underline whitespace-nowrap shrink-0">
+                    Mood Player <i data-lucide="arrow-up-right" class="w-3 h-3"></i>
+                  </a>
+                </div>
                 <p class="text-xs font-medium text-[var(--ink)]">${c.soundtrack}</p>
               </div>
 
@@ -2080,7 +2117,7 @@
                 <span class="text-xs font-semibold text-[var(--teal)]">${item.pct}% · ${rFlight}</span>
               </div>
               <div>
-                <h4 class="font-display text-2xl font-semibold leading-tight">${rc.city}, <span class="text-[var(--muted)] font-normal text-lg">${rc.country}</span></h4>
+                <h4 class="font-display text-2xl font-semibold leading-tight">${rc.city}<span class="text-[var(--muted)] font-normal text-lg">, ${rc.country}</span></h4>
                 <p class="text-xs text-[var(--muted)] mt-1 leading-relaxed">${rc.tagline}</p>
               </div>
             </div>
